@@ -56,7 +56,7 @@ window.NeonGame = { settings: { fpsLimit: 60 }, state: {}, viewport: {}, config:
   config.SUPER_CD = 30;
   config.DROP_EVERY = 45;
   config.DROP_LIFE = 75;
-  config.MAX_WEAPONS = 12;
+  config.MAX_WEAPONS = 15;
   config.FIRST_BOSS = 40;
   config.BOSS_EVERY = 55;
 
