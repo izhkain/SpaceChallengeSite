@@ -71,7 +71,7 @@
     let type = 'slime';
     const roll = Math.random();
     // Приоритет новых врагов выше по «весу» — проверяем от самых поздних к ранним
-    if      (t > 300 && roll > 0.82) type = 'heavy';
+    if      (t > 240 && roll > 0.82) type = 'heavy';
     else if (t > 150 && roll > 0.62) type = 'archer';
     else if (t > 55 && roll > 0.45) type = 'brute';
     else if (t > 22 && roll > 0.15) type = 'runner';
