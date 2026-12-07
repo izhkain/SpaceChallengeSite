@@ -546,7 +546,7 @@
       context.save();
       context.shadowColor = '#6ad8ff';
       context.shadowBlur = 26;
-      Game.drawText('НЕОН', viewport.width / 2, cy - 78, 68, '#dff4ff', 'center');
+      Game.drawText('ТВОЁ', viewport.width / 2, cy - 78, 68, '#dff4ff', 'center');
       context.shadowColor = '#c8a0ff';
       Game.drawText('ВЫЖИВАНИЕ', viewport.width / 2, cy - 16, 46, '#c8a0ff', 'center');
       context.restore();
